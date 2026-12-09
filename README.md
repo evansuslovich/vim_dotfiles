@@ -14,10 +14,15 @@ After cloning this project, run `~/.vim/activate.sh`.
 
 Uses `vim-plug` to manage bundles.
 
-We have included our `tmux.conf` as `tmux_example.conf`.  To use some of the
-vimmux :magic:, please link that  to `~/.tmux.conf`:
+We have included our `tmux.conf` as `tmux_example.conf`. `activate.sh` sets up
+tmux for you:
 
-`ln -s ~/.vim/tmux_example.conf ~/.tmux.conf`
+- links `~/.tmux.conf` to `tmux_example.conf`
+- links `~/.tmux.conf.user` to `tmux_user.conf` (personal overrides, including
+  the color theme)
+- installs the tmux plugin manager (TPM) and the plugins listed in the config
+
+Put your own tmux changes in `tmux_user.conf`, then reload with `Ctrl-a r`.
 
 ## Default Shortcuts
 
